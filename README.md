@@ -6,34 +6,34 @@ This repository contains __slides__, __notebooks__, and __datasets__ for the __M
 
 There are three lectures and one final project for this class.
 Lecture 1
-| title | studio lab |
-| :---: | ---: |
-| Introduction to ML | - |
-| Sample ML Model | - |
-| Model Evaluation |  |
-| Exploratory Data Analysis |  |
-| K Nearest Neighbors (KNN) |  |
-| Final Project |  |
+| title |
+| :---: |
+| Introduction to ML |
+| Sample ML Model |
+| Model Evaluation |
+| Exploratory Data Analysis |
+| K Nearest Neighbors (KNN) |
+| Final Project |
 
 Lecture 2
 
-| title | studio lab |
-| :---: | ---: |
-| Feature Engineering |  |
-| Tree-based Models |  |
-| Bagging | - |
-| Hyperparameter Tuning | - |
-| AWS AI/ML Services |  |
+| title |
+| :---: |
+| Feature Engineering |
+| Tree-based Models |
+| Bagging |
+| Hyperparameter Tuning |
+| AWS AI/ML Services |
 
 Lecture 3 
 
-| title | studio lab |
-| :---: | ---: |
-| Optimization | - |
-| Regression Models | - |
-| Boosting | - |
-| Neural Networks | NN |
-| AutoML |  |
+| title |
+| :---: |
+| Optimization |
+| Regression Models |
+| Boosting |
+| Neural Networks |
+| AutoML |
 
 
 **Final Project:** Practice working with a "real-world" tabular dataset for the final project. Final project dataset is in the [data/final_project folder](https://github.com/aws-samples/aws-machine-learning-university-accelerated-tab/tree/main/data/final_project). For more details on the final project, check out [this notebook](https://github.com/aws-samples/aws-machine-learning-university-accelerated-tab/blob/main/notebooks/MLA-TAB-DAY1-FINAL.ipynb).
